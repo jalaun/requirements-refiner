@@ -49,33 +49,6 @@ Each story card includes: Story ID, title, As a / I want / So that, status (Defi
 
 - File upload support for PDF, DOCX, and TXT
 
-## Cost overview
-
-### Building this MVP (Cursor / AI assistant)
-
-There is **no separate charge from this project** beyond whatever you already pay for Cursor (or your chosen AI coding tool). I did not deploy anything or provision cloud resources.
-
-### Running locally
-
-| Item | Cost |
-|------|------|
-| Python, FastAPI, Google ADK | **Free** (open source) |
-| Local server (`uvicorn`) | **Free** on your machine |
-| Cloud Run / hosting | **Not used** — $0 |
-
-### Gemini API (the only variable cost)
-
-When you refine requirements, the app calls **Gemini 2.5 Flash** through Google ADK. Pricing depends on whether you use the **free tier** or **paid tier** from [Google AI Studio](https://ai.google.dev/gemini-api/docs/pricing):
-
-| Tier | Typical limits | Input | Output |
-|------|----------------|-------|--------|
-| **Free** | ~1,500 requests/day, rate limits apply; data may be used to improve Google products | $0 | $0 |
-| **Paid** | Higher limits; data not used for product improvement | ~$0.30 / 1M tokens | ~$2.50 / 1M tokens |
-
-**Rough per-request estimate (paid tier):** a few pages of requirements might use ~2,000–8,000 input tokens and ~1,500–4,000 output tokens → about **$0.001–$0.02 per refinement** (well under a cent to a couple of cents). On the free tier, typical MVP usage is usually **$0** within daily limits.
-
-No Vertex AI, Cloud Run, or other GCP billable services are required for this local setup.
-
 ## Project layout
 
 ```
